@@ -1,0 +1,5 @@
+-- right join
+-- list departments, showing the employees in each department if any, otherwise NULL
+select e.name, d.department_name
+from employees e
+RIGHT JOIN departments d ON e.department_id = d.department_id

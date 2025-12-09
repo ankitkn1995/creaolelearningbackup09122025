@@ -1,0 +1,22 @@
+-- Insert into product
+INSERT INTO products (id, name, description, price, stock_quantity, created_at, updated_at) VALUES
+('58b5e7f1-1dc2-4e67-a279-d338b7a3f3c3', 'Echo', 'Great design with exceptional durability.', 219.99, 100, CURRENT_TIMESTAMP, CURRENT_TIMESTAMP),
+('f9370cb6-7200-4a03-8cb9-6f431c9e6cd5', 'Nova', 'Stylish and sleek. Perfect for daily use.', 149.50, 75, CURRENT_TIMESTAMP, CURRENT_TIMESTAMP),
+('01e4dc4d-b8fc-4e7a-8e59-34897f8f8673', 'Orbit', 'Compact, efficient, and reliable.', 89.99, 120, CURRENT_TIMESTAMP, CURRENT_TIMESTAMP),
+('97e72c79-3cbf-4378-8137-4c1ed690cbf9', 'Pulse', 'Minimalist design with high performance.', 199.99, 65, CURRENT_TIMESTAMP, CURRENT_TIMESTAMP),
+('cbe06f61-0466-4bcb-9406-775a82b2c9a1', 'Zenith', 'Advanced technology for smart homes.', 329.00, 45, CURRENT_TIMESTAMP, CURRENT_TIMESTAMP),
+('fb39b90e-c358-4697-9b42-2c7fbd0bb612', 'Vibe', 'High-quality audio with wireless convenience.', 179.75, 150, CURRENT_TIMESTAMP, CURRENT_TIMESTAMP),
+('56ed9df3-1f85-41ec-8268-8e70c3a28100', 'Quanta', 'Energy-efficient and eco-friendly.', 98.20, 80, CURRENT_TIMESTAMP, CURRENT_TIMESTAMP),
+('49db7d86-d4db-4720-88cb-c5747a5c80d7', 'Core', 'Engineered for speed and power.', 249.99, 90, CURRENT_TIMESTAMP, CURRENT_TIMESTAMP),
+('38d00dc0-4936-4f57-85e6-62b1c1c92fe2', 'Axis', 'Perfect alignment for your setup.', 110.00, 60, CURRENT_TIMESTAMP, CURRENT_TIMESTAMP),
+('aa97b89e-3a55-4ff9-9f26-3c3556adf47e', 'Prime', 'Top-tier quality and reliability.', 305.10, 55, CURRENT_TIMESTAMP, CURRENT_TIMESTAMP),
+('f3eec242-d33e-4d62-b621-6b2e93e774f3', 'Vertex', 'Smooth interface and premium build.', 145.99, 130, CURRENT_TIMESTAMP, CURRENT_TIMESTAMP),
+('15d30b9a-dffe-421c-86fb-3e3f92972c1c', 'Halo', 'Elegant design with ambient lighting.', 275.00, 70, CURRENT_TIMESTAMP, CURRENT_TIMESTAMP),
+('2e3f12ac-8f3f-4a8b-b34d-f70dfaf50df3', 'Bolt', 'Lightning-fast performance in compact form.', 159.25, 95, CURRENT_TIMESTAMP, CURRENT_TIMESTAMP),
+('9a7e5e24-32c1-4d2b-809f-cfa801aa6016', 'Spark', 'Bright ideas come alive.', 119.99, 85, CURRENT_TIMESTAMP, CURRENT_TIMESTAMP),
+('ee2a58d4-f712-43bc-84d5-729779388165', 'Glow', 'Soft light with vibrant output.', 89.00, 110, CURRENT_TIMESTAMP, CURRENT_TIMESTAMP),
+('7a6d2e31-0d4f-4c89-a9cf-4ddc850832cb', 'Nimbus', 'Cloud-enabled connectivity and style.', 265.50, 40, CURRENT_TIMESTAMP, CURRENT_TIMESTAMP),
+('0c08d8b3-e0db-4e76-9272-060a7e2e1ad0', 'Stratus', 'Lightweight but heavy-duty.', 189.00, 100, CURRENT_TIMESTAMP, CURRENT_TIMESTAMP),
+('ea95de34-c238-4c74-a8f0-c76199f8ed14', 'Drift', 'Smooth functionality for daily tasks.', 134.75, 150, CURRENT_TIMESTAMP, CURRENT_TIMESTAMP),
+('a3177d6d-b009-4a84-9cc5-6244ad7c9a43', 'Surge', 'Power up your productivity.', 240.00, 50, CURRENT_TIMESTAMP, CURRENT_TIMESTAMP),
+('518cda5a-3b8a-4e2e-a6b6-f1b2343ea6fa', 'Edge', 'Stay sharp with precision tools.', 170.40, 95, CURRENT_TIMESTAMP, CURRENT_TIMESTAMP);

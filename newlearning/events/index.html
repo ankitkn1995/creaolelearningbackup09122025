@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link href="./style.css" rel="stylesheet" >
+    <title>Document</title>
+  </head>
+  <body>
+    <div class="event-wrapper">
+      <div>
+        <h3>Event Bubbling</h3>
+
+        <div id="dropdown" class="dropdown">
+          <button class="dropdown-button">Dropdown Menu</button>
+          <ul class="dropdown-menu">
+            <li id="menu-item">Item 1</li>
+            <li>Item 2</li>
+            <li>Item 3</li>
+          </ul>
+        </div>
+      </div>
+      <div>
+        <h3>Event capturing</h3>
+        <div id="modal-background" class="modal-background">
+          <div class="modal-content">
+            <h2>Modal Title</h2>
+            <p>This is some content inside the modal.</p>
+            <button id="close-button">Close</button>
+          </div>
+        </div>
+        <button class="modal-button">Show modal</button>
+      </div>
+    </div>
+
+    <script src="./eventBubling.js"></script>
+    <script src="./eventCapturing.js"></script>
+  </body>
+</html>

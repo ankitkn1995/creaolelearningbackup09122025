@@ -1,0 +1,60 @@
+-- Run once per database
+-- CREATE EXTENSION IF NOT EXISTS "pgcrypto";
+
+-- Create a role table
+-- CREATE TABLE roles (
+-- role_id UUID PRIMARY KEY Default gen_random_uuid(),
+-- role_name Varchar(60) UNIQUE NOT NULL
+-- );
+-- Create table users
+-- CREATE TABLE users(
+-- id UUID PRIMARY KEY DEFAULT  gen_random_uuid(),
+-- username varchar(100) NOT NULL UNIQUE,
+-- email varchar(100) NOT NULL UNIQUE,
+-- password_hash varchar(255) NOT NULL,
+-- role_id UUID,
+-- created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP,
+-- updated_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP,
+-- FOREIGN KEY (role_id) REFERENCES roles(role_id)
+-- );
+-- create production table
+-- CREATE TABLE products(
+-- id UUID PRIMARY KEY DEFAULT gen_random_uuid(),
+-- name varchar (150) NOT NULL,
+-- description TEXT,
+-- price DECIMAL(10,2) NOT NULL CHECK(price >= 0),
+-- stock_quantity INT NOT NULL CHECK(stock_quantity>=0),
+-- created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP,
+-- updated_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP
+-- );
+-- create order table
+-- CREATE TABLE orders (
+-- id UUID PRIMARY KEY DEFAULT gen_random_uuid(),
+-- user_id uuid NOT NULL,
+-- order_date TIMESTAMP DEFAULT CURRENT_TIMESTAMP,
+-- status varchar(20) DEFAULT 'Pending',
+-- FOREIGN KEY (user_id) REFERENCES users(id)
+-- );
+-- create order items
+-- CREATE TABLE order_items(
+-- id UUID PRIMARY KEY DEFAULT gen_random_uuid(),
+-- 	order_id UUID NOT NULL,
+--     product_id UUID NOT NULL,
+--     quantity INT NOT NULL CHECK (quantity > 0),
+--     price_at_order DECIMAL(10, 2) NOT NULL CHECK (price_at_order >= 0),
+--     FOREIGN KEY (order_id) REFERENCES orders(id),
+--     FOREIGN KEY (product_id) REFERENCES products(id)
+-- )
+-- create table reviews
+-- create table reviews(
+-- 	id uuid primary key DEFAULT gen_random_uuid(),
+--  	user_id UUID NOT NULL,
+--     product_id UUID NOT NULL,
+--     rating INT NOT NULL CHECK (rating >= 1 AND rating <= 5),
+--     comment TEXT,
+--     created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP,
+--     updated_at TIMESTAMP,
+--     FOREIGN KEY (user_id) REFERENCES users(id),
+--     FOREIGN KEY (product_id) REFERENCES products(id),
+--     UNIQUE (user_id, product_id)
+-- )

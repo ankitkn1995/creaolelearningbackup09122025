@@ -1,0 +1,26 @@
+-- CREATE TABLE employees(
+-- employee_id SERIAL PRIMARY KEY,
+-- name VARCHAR(50),
+-- department_id INT,
+-- salary NUMERIC(10,2)
+-- );
+-- create table departments(
+-- department_id SERIAL PRIMARY KEY,
+-- department_name VARCHAR(50)
+-- )
+-- INSERT INTO employees (name, department_id, salary) VALUES
+-- ('John Doe', 1, 50000.00),
+-- ('Jane Smith', 2, 60000.00),
+-- ('Mike Brown', 3, 55000.00),
+-- ('Alice White', 4, 65000.00),
+-- ('Robert Black', NULL, 70000.00),
+-- ('Emily Davis', 1, 52000.00),
+-- ('Chris Green', 2, 58000.00),
+-- ('Laura Johnson', 3, 62000.00),
+-- ('Kevin Baker', NULL, 45000.00),
+-- ('Sarah Wilson', 4, 48000.00)
+-- INSERT INTO departments (department_name) VALUES
+-- ('HR'),
+-- ('Finance'),
+-- ('IT'),
+-- ('Marketing')

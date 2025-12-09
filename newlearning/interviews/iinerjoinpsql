@@ -1,0 +1,7 @@
+-- Inner join
+-- the list of employees and their respective department names
+
+-- select *
+select e.name,d.department_name
+from employees e
+INNER JOIN departments d ON e.department_id = d.department_id

@@ -1,0 +1,92 @@
+.event-wrapper {
+  text-align: center;
+}
+.dropdown {
+  position: relative;
+  display: inline-block;
+  border: 1px solid #ccc;
+  padding: 10px;
+  width: 200px;
+}
+
+.dropdown-button {
+  display: block;
+  width: 100%;
+  padding: 10px;
+  background-color: #136666;
+  border: none;
+  color: rgb(255, 255, 255);
+  text-align: center;
+  cursor: pointer;
+}
+
+.dropdown-menu {
+  display: none;
+  position: absolute;
+  top: 100%;
+  left: 0;
+  width: 100%;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  background-color: #f9f9f9;
+  border: 1px solid #ccc;
+}
+
+.dropdown-menu li {
+  padding: 10px;
+  cursor: pointer;
+}
+
+.dropdown-menu li:hover {
+  background-color: #ddd;
+}
+
+.modal-button {
+  display: block;
+  width: 200px;
+  padding: 10px;
+  background-color: #136666;
+  border: none;
+  color: rgb(255, 255, 255);
+  text-align: center;
+  cursor: pointer;
+  margin: 0 auto;
+}
+.modal-background {
+  display: none;
+  align-items: center;
+  justify-content: center;
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0, 0, 0, 0.5);
+  z-index: 1000;
+}
+.modal-background.show {
+  display: flex;
+}
+.modal-content {
+  background-color: white;
+  padding: 20px;
+  border-radius: 8px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3);
+  width: 300px;
+  text-align: center;
+}
+
+#close-button {
+  margin-top: 15px;
+  padding: 8px 12px;
+  background-color: #1b4444;
+  border: none;
+  color: white;
+  cursor: pointer;
+  border-radius: 4px;
+}
+
+#close-button:hover {
+  background-color: #45b5b9;
+}

@@ -1,0 +1,5 @@
+-- cross join
+-- Generate a Cartesian product of employees and departments
+select e.name, d.department_name
+from employees e
+CROSS JOIN departments d;

@@ -1,0 +1,24 @@
+-- Insert users
+INSERT INTO users(username,email,password_hash,role_id) VALUES
+('admin01', 'admin01@example.com', 'hashed_pwd1', (SELECT role_id FROM roles WHERE role_name = 'Admin')),
+('admin02', 'admin02@example.com', 'hashed_pwd2', (SELECT role_id FROM roles WHERE role_name = 'Admin')),
+
+('manager01', 'manager01@example.com', 'hashed_pwd3', (SELECT role_id FROM roles WHERE role_name = 'Manager')),
+('manager02', 'manager02@example.com', 'hashed_pwd4', (SELECT role_id FROM roles WHERE role_name = 'Manager')),
+('manager03', 'manager03@example.com', 'hashed_pwd5', (SELECT role_id FROM roles WHERE role_name = 'Manager')),
+
+('cust01', 'cust01@example.com', 'hashed_pwd6', (SELECT role_id FROM roles WHERE role_name = 'Customer')),
+('cust02', 'cust02@example.com', 'hashed_pwd7', (SELECT role_id FROM roles WHERE role_name = 'Customer')),
+('cust03', 'cust03@example.com', 'hashed_pwd8', (SELECT role_id FROM roles WHERE role_name = 'Customer')),
+('cust04', 'cust04@example.com', 'hashed_pwd9', (SELECT role_id FROM roles WHERE role_name = 'Customer')),
+('cust05', 'cust05@example.com', 'hashed_pwd10', (SELECT role_id FROM roles WHERE role_name = 'Customer')),
+('cust06', 'cust06@example.com', 'hashed_pwd11', (SELECT role_id FROM roles WHERE role_name = 'Customer')),
+('cust07', 'cust07@example.com', 'hashed_pwd12', (SELECT role_id FROM roles WHERE role_name = 'Customer')),
+('cust08', 'cust08@example.com', 'hashed_pwd13', (SELECT role_id FROM roles WHERE role_name = 'Customer')),
+('cust09', 'cust09@example.com', 'hashed_pwd14', (SELECT role_id FROM roles WHERE role_name = 'Customer')),
+('cust10', 'cust10@example.com', 'hashed_pwd15', (SELECT role_id FROM roles WHERE role_name = 'Customer')),
+('cust11', 'cust11@example.com', 'hashed_pwd16', (SELECT role_id FROM roles WHERE role_name = 'Customer')),
+('cust12', 'cust12@example.com', 'hashed_pwd17', (SELECT role_id FROM roles WHERE role_name = 'Customer')),
+('cust13', 'cust13@example.com', 'hashed_pwd18', (SELECT role_id FROM roles WHERE role_name = 'Customer')),
+('cust14', 'cust14@example.com', 'hashed_pwd19', (SELECT role_id FROM roles WHERE role_name = 'Customer')),
+('cust15', 'cust15@example.com', 'hashed_pwd20', (SELECT role_id FROM roles WHERE role_name = 'Customer'));

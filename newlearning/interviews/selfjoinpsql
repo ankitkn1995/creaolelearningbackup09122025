@@ -1,0 +1,6 @@
+-- self join
+-- Find pairs of employees who work in the same department
+select e1.name as employee1,e2.name as employee2,department_name
+from employees e1
+INNER JOIN employees e2 ON e1.department_id = e2.department_id AND e1.employee_id <> e2.employee_id
+INNER JOIN departments d ON e1.department_id = d.department_id
